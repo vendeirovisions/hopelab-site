@@ -237,7 +237,7 @@ footer .logo{display:block;margin-bottom:8px}
 <!-- ACCUEIL -->
 <section class="vue" id="v-accueil">
   <div class="hero">
-    <video class="hero-fond" src="videos/fond-accueil.mp4?v=hd" poster="videos/fond-accueil.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+    <video class="hero-fond" src="videos/fond-accueil.mp4" poster="videos/fond-accueil.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
     <div class="hero-voile"></div>
     <h1 class="titre">HopeLab</h1>
     <div><span class="bandeau">Apprends avec Hope</span></div>
@@ -279,7 +279,7 @@ footer .logo{display:block;margin-bottom:8px}
     <h2 class="titre sec-t" id="realisations">Réalisations</h2>
     <p class="sous">Quelques projets signés Hope. Ce que tu vois ici, tu vas apprendre à le faire.</p>
     <div class="demos">
-      <div class="demo demo-video"><video src="videos/transition-ia.mp4?v=hd" poster="videos/transition-ia.jpg" controls playsinline preload="metadata"></video><span class="bandeau">Transition IA</span></div>
+      <div class="demo demo-video"><video src="videos/transition-ia.mp4" poster="videos/transition-ia.jpg" controls playsinline preload="metadata"></video><span class="bandeau">Transition IA</span></div>
       <div class="demo"><div class="play">▶</div><span class="bandeau">Look ciné</span></div>
       <div class="demo"><div class="play">▶</div><span class="bandeau">Plan iPhone</span></div>
       <div class="demo"><div class="play">▶</div><span class="bandeau">Montage rythmé</span></div>
@@ -470,7 +470,7 @@ addEventListener("hashchange",route);route();
 
 const $=s=>document.querySelector(s);
 /* ===== À REMPLIR PAR HOPE ===== */
-const VIDEO_BIENVENUE="videos/bienvenue-ep5.mp4?v=hd";   // lien de la vidéo de bienvenue (ex : "videos/bienvenue.mp4")
+const VIDEO_BIENVENUE="videos/bienvenue-ep5.mp4";   // lien de la vidéo de bienvenue (ex : "videos/bienvenue.mp4")
 const ELEVES_INSCRITS=0;    // nombre RÉEL d'élèves inscrits (s'affiche dès qu'il est > 0)
 /* ============================== */
 document.querySelectorAll(".demo-video video").forEach(v=>{v.addEventListener("play",()=>v.parentElement.classList.add("lecture"));v.addEventListener("pause",()=>v.parentElement.classList.remove("lecture"));});
